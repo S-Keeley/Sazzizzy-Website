@@ -1,9 +1,9 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import Homepage from "../views/Homepage.vue"
-import CommissionsPage from '../views/CommissionsPage.vue'
-import ProjectsPage from '../views/ProjectsPage.vue'
-import AboutMePage from '../views/AboutMePage.vue'
-import Blog_UpdatesPage from '../views/Blog_UpdatesPage.vue'
+// import CommissionsPage from '../views/CommissionsPage.vue'
+// import ProjectsPage from '../views/ProjectsPage.vue'
+// import AboutMePage from '../views/AboutMePage.vue'
+// import Blog_UpdatesPage from '../views/Blog_UpdatesPage.vue'
 import NotFoundPage from '../views/NotFoundPage.vue'
 
 const router = createRouter({
