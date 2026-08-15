@@ -1,0 +1,228 @@
+@use './styles/_themeVars' as *;
+
+* {
+        font-family: $SiteFont;
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+body{
+    background: $BGGradient;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    background-attachment: fixed;
+    z-index: 0;
+    overflow-x: hidden;
+}
+
+.site-title{
+    background: $MagentaDark;
+    color: $VeryLightYellow;
+    font-family: $SiteFont;
+    margin: 0 ;
+    align-content: center;
+    align-items: center;
+    padding: 2%;
+    align-self: center;
+    text-align: center;
+    z-index: 14;
+    position: relative;
+    height: 20%;
+    font-size: clamp(1rem, 2.5vw, 3rem);
+}
+.site-nav{
+    position: relative;
+    display: flex;
+    text-align: center;
+    padding: 1%;
+    align-content: center;
+    background-color: $LightPinkTertiary;
+    color: $DarkPurple;
+    gap: 3%;
+    flex-flow: row;
+    align-items: center;
+    align-self: center;
+    justify-content: center;
+    z-index: 15;
+    height: 10%;
+    font-size: clamp(.8rem, 1.5vw, 2rem);
+
+}
+.blurb-section{
+    position: relative;
+    width: 100%;
+}
+
+
+
+.socials-circle div{
+    position: relative;
+    display: grid;
+    align-items: center;
+    align-self: center;
+    justify-items: center;
+    grid-template-columns: repeat(3, 1fr); // 2 columns, however many rows needed
+    gap: 5px;
+}
+
+.socials-circle a{
+    color:inherit;
+}
+.socials-circle p{
+    color:inherit;
+
+}
+.socials-circle i{
+    color:inherit;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: inherit;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+}
+        
+.art-bubble-circle {
+    border-radius: 50%;
+    background: $SocialsCircleGradient;
+    color: $MauveDarkPurple;
+    aspect-ratio: 1/1; 
+    border-color: $Whitish;
+    border-style: solid;
+    border-width: 15px;
+    z-index: 6;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    justify-content: flex-start;
+    text-align: center;
+    box-sizing: border-box;
+    gap:10%;
+    position:absolute;
+    width: 700px;
+    width:250px;
+    top: 600px;
+    top:250px;
+    width: clamp(250px,  25vw, 700px);
+    top: clamp(330px, 24vw, 600px);
+    left:-50px;
+    left:30px;
+    left:clamp(-50px, 5vw - 50px, 30px);
+    overflow:hidden;
+
+}
+.socials-circle {
+    width: clamp(150px, 16vw, 400px);
+    border-radius: 50%;
+    background: $SocialsCircleGradient;
+    color: $MauveDarkPurple;
+    aspect-ratio: 1/1; 
+    border-color: $Whitish;
+    border-style: solid;
+    border-width: 15px;
+    z-index: 6;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    justify-content: center;
+    text-align: center;
+    padding: 5%;
+    box-sizing: border-box;
+    gap:10%;
+    position:absolute;
+    padding-top: 4%;
+    overflow: hidden;
+    top: clamp(200px, 145vw, 500px);
+    top:300px;
+    top:250px;
+    top:clamp(250px, 40vw, 300px);
+    right: 50px;
+    right:0px;
+    right:clamp(0px, 4vw - 50px, 50px);
+    font-size: 40px;
+    font-size:10px;
+    font-size: clamp(10px, 1.4vw, 40px);
+}
+.blurb-circle{
+    width: clamp(350px, 64.7vw ,1800px);
+
+    aspect-ratio: 1/1;
+    border-radius: 50%;
+    background: linear-gradient(0deg,rgba(249, 187, 105, 1) 0%, rgba(184, 54, 114, 1) 100%);
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content:flex-start;
+    text-align: center;
+    padding: 5%;
+    box-sizing: border-box;
+    border-color: $Ochre;
+    border-style: solid;
+    border-width: 15px;
+    z-index: 5;
+    gap: 5%;
+    margin-top: -5%;
+    position: absolute;
+    padding-left: 8%;
+    padding-right: 8%;
+    left: 50%;
+    transform: translateX(-50%);
+    top: -80px; 
+
+
+}
+.blurb-circle h2{
+
+    font-size: clamp(24px, 3.4vw, 100px);
+    color: $LightPinkPrimaryBG;
+    padding-top: clamp(90px, 80px + 3.125vw, 160px);
+
+    overflow-x:hidden;
+    overflow-y: visible;
+    margin:none;
+    height: max-content;
+    
+}
+.blurb-circle p{
+    font-size: clamp(11px, 2.5vw, 72px);
+    color: $DarkPurple;
+    text-align: center;
+    text-justify:auto;
+    max-height: 100%;
+    overflow-y: auto;
+    overflow-x:hidden
+
+}
+.blurb-circle p a{
+    color: $MauveDarkPurple;
+}
+.maintenance-img{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+    width: clamp(320px, 40vw , 1200px);
+    height: auto;
+    aspect-ratio: 1/1;
+    right: 50%;
+    transform: translateX(50%);
+    position:absolute;
+    overflow:visible;
+}
+.profile-art-bubble-img{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    align-content: center;
+    width: clamp(250px,  25vw, 700px);
+    height: auto;
+    aspect-ratio: 1/1;
+
+}

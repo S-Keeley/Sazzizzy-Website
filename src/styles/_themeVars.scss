@@ -1,0 +1,33 @@
+//Colors- pink
+$LightPinkPrimaryBG: #FFE4DA;
+$LightPinkSecondaryBG: #FFC3BD;
+$LightPinkTertiary: #FF8B87;
+$MagentaLight: #EE5782;
+$MagentaDark: #B83672;
+$MauveDarkPurple: #851461;
+$DarkPurple: #3B082A;
+$BlackPurple: #3B082A;
+//Colors- yellowish
+$VeryLightYellow: #FFEEDA;
+$VeryLightYellowSecondary: #FFDDA0;
+$Goldenrod: #F9BB69;
+$Pumpkin: #ED8C43;
+$Chestnut: #B85636;
+$Ochre: #853014; 
+$DarkBrown: #3B1108;
+$BlackYellow: #3B1108;
+$Whitish: #FFF6F3;
+$BlurbCircleGradient: linear-gradient(0deg,rgba(255, 195, 189, 1) 0%, rgba(255, 228, 218, 1) 100%);
+$SocialsCircleGradient: linear-gradient(0deg,rgba(255, 139, 135, 1) 0%, rgba(184, 54, 114, 1) 100%);
+$BGGradient: linear-gradient(0deg,rgba(255, 228, 218, 1) 0%, rgba(255, 195, 189, 1) 100%);
+
+$SiteFont: 'SiteFont', sans-serif;
+
+@font-face{
+    font-family: "SiteFont";
+    src: url("../assets/fonts/mini-wakuwaku.otf") format('opentype');
+    font-weight: 100;
+    font-style: normal;
+}
+
+

@@ -1,7 +1,8 @@
 <script setup lang="ts">
-import HelloWorld from './components/HelloWorld.vue'
+import NavBarHeader from './components/NavBarHeader.vue'
 </script>
 
 <template>
-  <HelloWorld />
+  <NavBarHeader />
+  <router-view />
 </template>
