@@ -3,7 +3,7 @@ import Homepage from "../views/Homepage.vue"
 // import CommissionsPage from '../views/CommissionsPage.vue'
 // import ProjectsPage from '../views/ProjectsPage.vue'
 // import AboutMePage from '../views/AboutMePage.vue'
-// import Blog_UpdatesPage from '../views/Blog_UpdatesPage.vue'
+import Blog_UpdatesPage from '../views/Blog_UpdatesPage.vue'
 import NotFoundPage from '../views/NotFoundPage.vue'
 
 const router = createRouter({
@@ -13,12 +13,15 @@ const router = createRouter({
     { path: '/commission-info', name: 'commission-info', component: NotFoundPage },
     { path: '/projects', name: 'projects', component: NotFoundPage },
     { path: '/about', name: 'about', component: NotFoundPage },
-    { path: '/blog', name: 'blog', component: NotFoundPage },
+    // { path: '/blog', name: 'blog', component: NotFoundPage },
     { path: '/NotFound', name: 'NotFound', component: NotFoundPage },
+
+
     // { path: '/commission-info', name: 'commission-info', component: CommissionsPage },
     // { path: '/projects', name: 'projects', component: ProjectsPage },
     // { path: '/about', name: 'about', component: AboutMePage },
-    // { path: '/blog', name: 'blog', component: Blog_UpdatesPage },
+    { path: '/blog', name: 'blog', component: Blog_UpdatesPage },
+    { path: '/blog/:id', name: 'blog-post', component: Blog_UpdatesPage }
     // { path: '/NotFound', name: 'NotFound', component: NotFoundPage },
   ],
 })
