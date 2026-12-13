@@ -5,6 +5,7 @@ import Homepage from "../views/Homepage.vue"
 // import AboutMePage from '../views/AboutMePage.vue'
 import Blog_UpdatesPage from '../views/Blog_UpdatesPage.vue'
 import NotFoundPage from '../views/NotFoundPage.vue'
+import Marisearch from '../views/Project Pages/Marisearch/Marisearch.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -21,7 +22,8 @@ const router = createRouter({
     // { path: '/projects', name: 'projects', component: ProjectsPage },
     // { path: '/about', name: 'about', component: AboutMePage },
     { path: '/blog', name: 'blog', component: Blog_UpdatesPage },
-    { path: '/blog/:id', name: 'blog-post', component: Blog_UpdatesPage }
+    { path: '/blog/:id', name: 'blog-post', component: Blog_UpdatesPage },
+    {path: '/projects/marisearch', name: 'Marisearch', component: Marisearch}
     // { path: '/NotFound', name: 'NotFound', component: NotFoundPage },
   ],
 })
