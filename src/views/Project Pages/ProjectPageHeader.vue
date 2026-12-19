@@ -25,7 +25,7 @@ import { projectSubdomain } from '../../siteConfig';
             <div class="nav-link dropdown">
                 <a href="https://sazzizzy.com/projects" class="nav-link">Other Projects</a>
                 <div class="dropdown-content">
-                    <router-link to="/projects/basamortuko" class="dropdown-link basamortuko-navlink">Basamortuko</router-link>
+                    <router-link to="/projects/basamortuko" class="dropdown-link basamortuko-navlink">Pip and Lu: Basamortuko</router-link>
                     <router-link to="/projects/aslora" class="dropdown-link aslora-navlink">Aslora</router-link>
                 </div>
             </div>
