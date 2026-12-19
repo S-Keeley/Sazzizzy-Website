@@ -17,9 +17,9 @@ import { RouterLink } from 'vue-router';
             <div class="nav-link dropdown">
                 <router-link to="/projects" class="nav-link">Projects</router-link>
                 <div class="dropdown-content">
-                    <router-link to="/projects/basamortuko" class="dropdown-link basamortuko-navlink">Basamortuko</router-link>
-                    <router-link to="/projects/aslora" class="dropdown-link aslora-navlink">Aslora</router-link>
-                    <router-link to="/projects/marisearch" class="dropdown-link marisearch-navlink">Marisearch</router-link>
+                    <a href="https://aslora.sazzizzy.com" class="dropdown-link aslora-navlink">Aslora</a>
+                    <a href="https://basamortuko.sazzizzy.com" class="dropdown-link basamortuko-navlink">Basamortuko</a>
+                    <a href="https://marisearch.sazzizzy.com" class="dropdown-link marisearch-navlink">Marisearch</a>
                 </div>
                
             </div>
