@@ -9,6 +9,7 @@ import NotFoundPage from '../views/NotFoundPage.vue'
 import Marisearch from '../views/Project Pages/Marisearch/Marisearch.vue'
 import Aslora from '../views/Project Pages/Aslora/Aslora.vue'
 import Basamortuko from '../views/Project Pages/Basamortuko/Basamortuko.vue'
+import ProjectsPage from '../views/ProjectsPage.vue'
 
 
 
@@ -30,7 +31,7 @@ const router = createRouter({
   routes: [     
     ...projectRedirects,
     { path: '/', name: 'home', component: projectSubdomain ? homePages[projectSubdomain] : Homepage },    { path: '/commission-info', name: 'commission-info', component: NotFoundPage },
-    { path: '/projects', name: 'projects', component: NotFoundPage },
+    { path: '/projects', name: 'projects', component: ProjectsPage },
     { path: '/about', name: 'about', component: NotFoundPage },
     // { path: '/blog', name: 'blog', component: NotFoundPage },
     { path: '/NotFound', name: 'NotFound', component: NotFoundPage },

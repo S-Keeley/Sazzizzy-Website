@@ -25,7 +25,7 @@ main {
   flex: 1;
   position: relative;
 }
-//#region navbar
+// #region navbar
 .site-title{
     background: $MagentaDark;
     color: $VeryLightYellow;
@@ -192,6 +192,175 @@ main {
     flex: 1;
 }
 // #endregion 
+
+// #region Basamortuko Project Page vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+.pipandlu-nav{
+    position: relative;
+    display: flex;
+    text-align: center;
+    padding: 1%;
+    align-content: center;
+    background-color: $Pumpkin;
+    color: $BlackYellow;
+    gap: 3%;
+    flex-flow: row;
+    align-items: center;
+    align-self: center;
+    justify-content: center;
+    z-index: 15;
+    height: 5%;
+    font-size: clamp(.8rem, 1.5vw, 2rem);
+}
+.pipandlu-logo{
+    width: 10%;
+    align-self: center;
+    text-align: center;
+    align-items: center;
+    align-content: center;
+    flex-flow: row;
+
+    font-family: $SiteFont;
+    align-content: center;
+    align-items: center;
+    align-self: center;
+    text-align: center;
+    z-index: 14;
+    position: relative;
+    font-size: clamp(1rem, 2.5vw, 3rem);
+
+}
+.pipandlu-nav-title{
+    font-size: xx-large;
+}
+.pipandlu-body{
+    background: $VeryLightYellow;
+    background-color: $VeryLightYellow;
+    // background-image: url("./assets/Marisearch/MARISEARCH_POSTERSiteResize.jpg");
+    background-size: 100vw;
+    overflow: visible;
+    color: $Ochre
+
+}
+
+.blurb-circle-pipandlu{
+    width: clamp(350px, 64.7vw ,1800px);
+
+    aspect-ratio: 1/1;
+    border-radius: 50%;
+    background: $VeryLightYellowSecondary;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content:flex-start;
+    text-align: center;
+    padding: 5%;
+    box-sizing: border-box;
+    border-color: $Chestnut;
+    border-style: solid;
+    border-width: 15px;
+    z-index: 5;
+    gap: 5%;
+    margin-top: -5%;
+    position: absolute;
+    padding-left: 8%;
+    padding-right: 8%;
+    left: 50%;
+    transform: translateX(-50%);
+    top: -80px; 
+    font-size: xx-large;
+
+
+}
+.blurb-text-pipandlu{
+    padding-top: 30%;
+    flex: 1;
+}
+// #endregion
+// #region aslora Project Page vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+.aslora-nav{
+    position: relative;
+    display: flex;
+    text-align: center;
+    padding: 1%;
+    align-content: center;
+    background-color: $AsloraTertiary-Color;
+    color: $LightPinkSecondaryBG;
+    gap: 3%;
+    flex-flow: row;
+    align-items: center;
+    align-self: center;
+    justify-content: center;
+    z-index: 15;
+    height: 5%;
+    font-size: clamp(.8rem, 1.5vw, 2rem);
+}
+.aslora-logo{
+    width: 10%;
+    align-self: center;
+    text-align: center;
+    align-items: center;
+    align-content: center;
+    flex-flow: row;
+
+    font-family: $SiteFont;
+    align-content: center;
+    align-items: center;
+    align-self: center;
+    text-align: center;
+    z-index: 14;
+    position: relative;
+    font-size: clamp(1rem, 2.5vw, 3rem);
+
+}
+.aslora-nav-title{
+    font-size: xx-large;
+}
+.aslora-body{
+    background: $Aslora-Color;
+    background-color: $Aslora-Color;
+    // background-image: url("./assets/Marisearch/MARISEARCH_POSTERSiteResize.jpg");
+    background-size: 100vw;
+    overflow: visible;
+    color: $MauveDarkPurple
+
+}
+
+.blurb-circle-aslora{
+    width: clamp(350px, 64.7vw ,1800px);
+
+    aspect-ratio: 1/1;
+    border-radius: 50%;
+    background: $LightPinkPrimaryBG;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content:flex-start;
+    text-align: center;
+    padding: 5%;
+    box-sizing: border-box;
+    border-color: $LightPinkTertiary;
+    border-style: solid;
+    border-width: 15px;
+    z-index: 5;
+    gap: 5%;
+    margin-top: -5%;
+    position: absolute;
+    padding-left: 8%;
+    padding-right: 8%;
+    left: 50%;
+    transform: translateX(-50%);
+    top: -80px; 
+    font-size: xx-large;
+
+
+}
+.blurb-text-aslora{
+    padding-top: 30%;
+    flex: 1;
+}
+// #endregion
 // #region Footer
 .Footer{
     position: relative;
@@ -239,8 +408,8 @@ main {
     color: $DarkBrown;
 }
 .aslora-footer{
-    background-color: $MagentaLight;
-    color: $BlackPurple;
+    background-color: $AsloraTertiary-Color;
+    color: $LightPinkSecondaryBG;
 }
 .site-footer-contents{
     display: flex;
@@ -425,7 +594,93 @@ a{
 
 }
 // #endregion
+// #region Projects Page vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+.project{
+    display: flex;
+    border: 15px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 90vw;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    align-self: center;
+    padding: 5%;
+    margin: 10px;
+}
+.main-project{
+   
 
+}
+.aslora-project{
+    background-color: $AsloraTertiary-Color;
+    color: $Aslora-Color;
+    border-color: $Aslora-Color;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    align-self: center;
+    flex-direction: column;
+    text-align: center;
+    padding: 5%;
+    border: 15px;
+    border-radius: 15px;
+    border-width: 5px;
+    width: 90vw;
+}
+.pipandlu-project{
+    background-color: $Ochre;
+    color: $Goldenrod;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    align-self: center;
+    flex-direction: column;
+    text-align: center;
+    padding: 5%;
+    border: 15px;
+    border-radius: 15px;
+    border-width: 5px;
+    width: 90vw;
+}
+.marisearch-project{
+    background-color: $MarisearchTertiary-Color;
+    color: $MarisearchSecondary-Color;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    align-self: center;
+    flex-direction: column;
+    text-align: center;
+    padding: 5%;
+    border: 15px;
+    border-radius: 15px;
+    border-width: 5px;
+    width: 90vw;
+}
+.aslora-project:hover{
+    background-color: $Aslora-Color;
+    color: $AsloraTertiary-Color;
+}
+.pipandlu-project:hover{
+    background-color: $Pumpkin;
+    color: $Ochre;
+}
+.marisearch-project:hover{
+    background-color: $MarisearchSecondary-Color;
+    color: $MarisearchTertiary-Color;
+}
+.project-title{
+    color: $Whitish;
+    font-size: xx-large;
+}
+
+// #endregion
 .maintenance-img{
     display: block;
     width: clamp(320px, 40vw , 1200px);

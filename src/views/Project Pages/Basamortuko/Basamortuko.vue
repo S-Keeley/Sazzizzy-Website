@@ -1,8 +1,13 @@
 <script setup lang="ts">
+import ProjectPageHeader from '../ProjectPageHeader.vue';
+
+
 </script>
 
 <template>
-    <body class="basamortuko-body">
+    
+  <body class="pipandlu-body">
+        <ProjectPageHeader />
         <!-- <div>Bubble 1, centered, large, Overview</div>
         <div>Bubble 2, left, medium, gif</div>
         <div>Bubble 4, right, small,image?</div>
@@ -11,10 +16,10 @@
         <div>Bubble 6, center, Large, Gameplay</div>
         <div>Bubble 7, right, small,image?</div>
          -->
-        <section class="blurb-section-basamortuko">
-        <div class="blurb-circle-basamortuko">
-            <p class="blurb-text-basamortuko">
-                Basamortuko is a game 
+        <section class="blurb-section">
+        <div class="blurb-circle-pipandlu">
+            <p class="blurb-text-pipandlu">
+                Basamortuko is a game I am currently developing! More information will be added soon. 
             </p>
         </div>
         </section>

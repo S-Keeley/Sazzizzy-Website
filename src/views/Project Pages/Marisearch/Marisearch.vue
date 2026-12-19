@@ -17,7 +17,7 @@ import ProjectPageHeader from '../ProjectPageHeader.vue';
         <div>Bubble 6, center, Large, Gameplay</div>
         <div>Bubble 7, right, small,image?</div>
          -->
-        <section class="blurb-section-marisearch">
+        <section class="blurb-section">
         <div class="blurb-circle-marisearch">
             <p class="blurb-text-marisearch">
                 Marisearch is a game I am currently developing! More information will be added soon. 
