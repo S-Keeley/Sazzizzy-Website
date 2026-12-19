@@ -1,9 +1,6 @@
 <script setup lang="ts">
-import { RouterLink, useRoute } from 'vue-router'
-import { computed } from 'vue'
 import { projectSubdomain } from '../siteConfig';
 
-const route = useRoute()
 
 </script>
 <template>

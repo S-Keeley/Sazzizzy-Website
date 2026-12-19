@@ -27,8 +27,9 @@ const projectRedirects = ['marisearch', 'aslora', 'pipandlu'].map(name => ({
 }))
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
-  routes: [
-{ path: '/', name: 'home', component: projectSubdomain ? homePages[projectSubdomain] : Homepage },    { path: '/commission-info', name: 'commission-info', component: NotFoundPage },
+  routes: [     
+    ...projectRedirects,
+    { path: '/', name: 'home', component: projectSubdomain ? homePages[projectSubdomain] : Homepage },    { path: '/commission-info', name: 'commission-info', component: NotFoundPage },
     { path: '/projects', name: 'projects', component: NotFoundPage },
     { path: '/about', name: 'about', component: NotFoundPage },
     // { path: '/blog', name: 'blog', component: NotFoundPage },
