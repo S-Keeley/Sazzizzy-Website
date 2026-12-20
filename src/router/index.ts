@@ -16,9 +16,9 @@ import ProjectsPage from '../views/ProjectsPage.vue'
 const homePages = {
   marisearch: Marisearch,
   aslora: Aslora,
-  pipandlu: Basamortuko,
+  rewand: Basamortuko,
 }
-const projectRedirects = ['marisearch', 'aslora', 'pipandlu'].map(name => ({
+const projectRedirects = ['marisearch', 'aslora', 'rewand'].map(name => ({
   path: `/projects/${name}/:rest(.*)?`,
   component: NotFoundPage,
   beforeEnter: (to: any) => {

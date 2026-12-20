@@ -34,12 +34,12 @@ export const socials: Record<string, Social[]> = {
     { url: 'https://www.facebook.com/Marisearch', icon: facebook },
     { url: 'mailto:marisearch@sazzizzy.com', icon: email },
   ],
-  pipandlu: [
-    { url: 'https://x.com/PipandLu', icon: twitter },
-    { url: 'https://www.instagram.com/pipandlugame/', icon: instagram },
-    { url: 'https://www.reddit.com/r/PipAndLu/', icon: reddit },
-    { url: 'https://www.facebook.com/PipAndLu/', icon: facebook },
-    { url: 'mailto:pipandlu@sazzizzy.com', icon: email },
+  rewand: [
+    { url: 'https://x.com/rewandgame', icon: twitter },
+    { url: 'https://www.instagram.com/rewandgame/', icon: instagram },
+    { url: 'https://www.reddit.com/r/rewand/', icon: reddit },
+    { url: 'https://www.facebook.com/RewandGame/', icon: facebook },
+    { url: 'mailto:rewand@sazzizzy.com', icon: email },
     { url: 'https://discord.gg/BzQz44sJ8U', icon: discord },
   ],
   aslora: [

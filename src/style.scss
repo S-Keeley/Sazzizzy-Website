@@ -33,12 +33,11 @@ main {
     margin: 0 ;
     align-content: center;
     align-items: center;
-    padding: 2%;
+    padding: 1%;
     align-self: center;
     text-align: center;
     z-index: 14;
     position: relative;
-    height: 20%;
     font-size: clamp(1rem, 2.5vw, 3rem);
 }
 .site-nav{
@@ -97,6 +96,13 @@ main {
 }
 .marisearch-navlink:hover{
     color:$Marisearch-Color;
+}
+.nav-saz-logo{
+    height: 100px;
+    width: auto;
+    display: block;
+    margin: 0 auto; 
+    color: $Whitish;
 }
 //#endregion 
 //#endregion
@@ -194,7 +200,7 @@ main {
 // #endregion 
 
 // #region Basamortuko Project Page vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
-.pipandlu-nav{
+.rewand-nav{
     position: relative;
     display: flex;
     text-align: center;
@@ -211,7 +217,7 @@ main {
     height: 5%;
     font-size: clamp(.8rem, 1.5vw, 2rem);
 }
-.pipandlu-logo{
+.rewand-logo{
     width: 10%;
     align-self: center;
     text-align: center;
@@ -229,10 +235,10 @@ main {
     font-size: clamp(1rem, 2.5vw, 3rem);
 
 }
-.pipandlu-nav-title{
+.rewand-nav-title{
     font-size: xx-large;
 }
-.pipandlu-body{
+.rewand-body{
     background: $VeryLightYellow;
     background-color: $VeryLightYellow;
     // background-image: url("./assets/Marisearch/MARISEARCH_POSTERSiteResize.jpg");
@@ -242,7 +248,7 @@ main {
 
 }
 
-.blurb-circle-pipandlu{
+.blurb-circle-rewand{
     width: clamp(350px, 64.7vw ,1800px);
 
     aspect-ratio: 1/1;
@@ -272,7 +278,7 @@ main {
 
 
 }
-.blurb-text-pipandlu{
+.blurb-text-rewand{
     padding-top: 30%;
     flex: 1;
 }
@@ -403,7 +409,7 @@ main {
     color: $BlackPurple;
 
 }
-.pipandlu-footer{
+.rewand-footer{
     background-color: $Pumpkin;
     color: $DarkBrown;
 }
@@ -422,6 +428,12 @@ main {
     flex-flow: row;
     gap:5px;
 
+}
+.footer-saz-logo{
+    justify-content: baseline;
+    height: 60px;
+    color: $Whitish;
+    fill: $Whitish;
 }
 // #endregion
 // #region Home stuff vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
@@ -631,7 +643,7 @@ a{
     border-width: 5px;
     width: 90vw;
 }
-.pipandlu-project{
+.rewand-project{
     background-color: $Ochre;
     color: $Goldenrod;
     display: flex;
@@ -667,7 +679,7 @@ a{
     background-color: $Aslora-Color;
     color: $AsloraTertiary-Color;
 }
-.pipandlu-project:hover{
+.rewand-project:hover{
     background-color: $Pumpkin;
     color: $Ochre;
 }

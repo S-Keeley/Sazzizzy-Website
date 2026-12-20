@@ -6,7 +6,7 @@ import ProjectPageHeader from '../ProjectPageHeader.vue';
 
 <template>
     
-  <body class="pipandlu-body">
+  <body class="rewand-body">
         <ProjectPageHeader />
         <!-- <div>Bubble 1, centered, large, Overview</div>
         <div>Bubble 2, left, medium, gif</div>
@@ -17,9 +17,9 @@ import ProjectPageHeader from '../ProjectPageHeader.vue';
         <div>Bubble 7, right, small,image?</div>
          -->
         <section class="blurb-section">
-        <div class="blurb-circle-pipandlu">
-            <p class="blurb-text-pipandlu">
-                Basamortuko is a game I am currently developing! More information will be added soon. 
+        <div class="blurb-circle-rewand">
+            <p class="blurb-text-rewand">
+                Rewand is a game I am currently developing! More information will be added soon. 
             </p>
         </div>
         </section>
