@@ -12,9 +12,9 @@
         body: string
     }
     const posts: BlogPost[] = [
-    { id: 1, title: 'Lorem Ipsum Title', dateWritten: 'Sept 1, 2026', relevantProjects: ['Basamortuko'], body: `...` },
+    { id: 1, title: 'Lorem Ipsum Title', dateWritten: 'Sept 1, 2026', relevantProjects: ['rewand'], body: `...` },
     { id: 2, title: 'Second Fake Post', dateWritten: 'Aug 20, 2026', relevantProjects: ['Aslora'], body: `...` },
-    { id: 3, title: 'Third Fake Post', dateWritten: 'Aug 10, 2026', relevantProjects: ['Basamortuko', 'Aslora'], body: `...` }
+    { id: 3, title: 'Third Fake Post', dateWritten: 'Aug 10, 2026', relevantProjects: ['rewand', 'Aslora'], body: `...` }
     ]
     const initialId = route.params.id ? Number(route.params.id) : posts[posts.length - 1].id
 

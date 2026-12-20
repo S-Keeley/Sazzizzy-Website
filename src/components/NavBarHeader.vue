@@ -19,7 +19,7 @@ import SazzizzyLogo from './SazzizzyLogo.vue';
                 <router-link to="/projects" class="nav-link">Projects</router-link>
                 <div class="dropdown-content">
                     <a href="https://aslora.sazzizzy.com" class="dropdown-link aslora-navlink">Aslora</a>
-                    <a href="https://rewand.sazzizzy.com" class="dropdown-link basamortuko-navlink">Rewand</a>
+                    <a href="https://rewand.sazzizzy.com" class="dropdown-link rewand-navlink">Rewand</a>
                     <a href="https://marisearch.sazzizzy.com" class="dropdown-link marisearch-navlink">Marisearch</a>
                 </div>
                

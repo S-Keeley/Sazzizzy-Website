@@ -81,13 +81,13 @@ main {
 .aslora-navlink{
     color:$AsloraSecondary-Color;
 }
-.basamortuko-navlink{
+.rewand-navlink{
     color: $Pumpkin;
 }
 .aslora-navlink:hover{
     color:$Aslora-Color;
 }
-.basamortuko-navlink:hover{
+.rewand-navlink:hover{
     color: $Chestnut;
 }
 
@@ -199,7 +199,7 @@ main {
 }
 // #endregion 
 
-// #region Basamortuko Project Page vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+// #region rewand Project Page vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
 .rewand-nav{
     position: relative;
     display: flex;
@@ -918,7 +918,7 @@ $borderW: 5px;
     
 }
 
-.blob-btn--basamortuko{
+.blob-btn--rewand{
     --tag-color: #{$Chestnut};
 }
 .blob-btn--aslora{
@@ -936,7 +936,7 @@ $borderW: 5px;
   background: $MauveDarkPurple; // default fallback
 
   &--aslora { background: $Aslora-Color; }
-  &--basamortuko { background: $Ochre; }
+  &--rewand { background: $Ochre; }
   &--marisearch { background: $Marisearch-Color; }
 }
 // #endregion

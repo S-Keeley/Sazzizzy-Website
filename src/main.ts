@@ -10,7 +10,7 @@ app.mount('#app')
 
 const projectIcons: Record<string, string> = {
   marisearch: '/favicon-marisearch.png',
-  rewand: '/favicon-basamortuko.png',
+  rewand: '/favicon-rewand.png',
   aslora: '/favicon-aslora.png',
 
 }

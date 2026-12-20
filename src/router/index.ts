@@ -8,7 +8,7 @@ import Blog_UpdatesPage from '../views/Blog_UpdatesPage.vue'
 import NotFoundPage from '../views/NotFoundPage.vue'
 import Marisearch from '../views/Project Pages/Marisearch/Marisearch.vue'
 import Aslora from '../views/Project Pages/Aslora/Aslora.vue'
-import Basamortuko from '../views/Project Pages/Basamortuko/Basamortuko.vue'
+import rewand from '../views/Project Pages/Rewand/Rewand.vue'
 import ProjectsPage from '../views/ProjectsPage.vue'
 
 
@@ -16,7 +16,7 @@ import ProjectsPage from '../views/ProjectsPage.vue'
 const homePages = {
   marisearch: Marisearch,
   aslora: Aslora,
-  rewand: Basamortuko,
+  rewand: rewand,
 }
 const projectRedirects = ['marisearch', 'aslora', 'rewand'].map(name => ({
   path: `/projects/${name}/:rest(.*)?`,
